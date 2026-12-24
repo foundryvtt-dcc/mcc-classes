@@ -45,7 +45,7 @@ class ActorSheetSentinel extends DCCSheet {
             updates['system.skills.-=maxTechLevel'] = null
         }
 
-        if (Object.keys(updates).length) {
+        if (Object.keys(updates).length && this.isEditable) {
             this.actor.update(updates)
         }
         return context
