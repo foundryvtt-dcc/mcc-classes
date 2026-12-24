@@ -47,7 +47,7 @@ class ActorSheetRover extends DCCSheet {
 
         Object.assign(updates, roverAttackBonusUpdates(this.actor._source.system.details))
 
-        if (Object.keys(updates).length && this.actor.isOwner) {
+        if (Object.keys(updates).length && this.isEditable) {
             this.actor.update(updates)
         }
         return context
